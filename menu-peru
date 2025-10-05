@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ruta Gastronómica del Perú</title>
+<style>
+  :root{
+    --rojo:#b71c1c;
+    --ocre:#d7a84a;
+    --beige:#f6ead6;
+    --texto:#2c2c2c;
+  }
+  body{
+    margin:0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, var(--beige), #fff);
+    color:var(--texto);
+    padding:18px;
+  }
+  .container{
+    max-width:760px;
+    margin:0 auto;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+    overflow:hidden;
+  }
+  header{
+    background:linear-gradient(90deg, rgba(183,28,28,0.95), rgba(215,168,74,0.95));
+    color:#fff;
+    padding:18px;
+    text-align:center;
+  }
+  header h1{margin:0;font-size:1.4rem;letter-spacing:0.6px}
+  header p{margin:6px 0 0;font-size:0.95rem;opacity:0.95}
+  .map{
+    padding:16px;
+    text-align:center;
+    background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.9));
+  }
+  .map img{max-width:88%;height:auto;border-radius:8px;border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+  section{padding:14px 18px;border-top:1px solid #f0e7d8}
+  .region-title{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .region-title h2{margin:0;font-size:1.05rem;color:var(--rojo)}
+  .note{font-size:0.9rem;color:#5b4035;margin-bottom:10px}
+  .dish{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    margin-bottom:12px;
+  }
+  .dish img{
+    width:110px;height:80px;object-fit:cover;border-radius:8px;border:2px solid #fff;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08)
+  }
+  .dish .info{flex:1}
+  .dish .info strong{display:block;color:#3b2a24}
+  .slogan{
+    text-align:center;padding:16px 14px;background:linear-gradient(90deg, rgba(215,168,74,0.06), rgba(183,28,28,0.02));
+    font-style:italic;color:#5b4035
+  }
+  footer{font-size:0.82rem;color:#666;text-align:center;padding:12px}
+  @media (max-width:420px){ .dish img{width:95px;height:70px} }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🇵🇪 Ruta Gastronómica del Perú</h1>
+      <p>Un viaje vertical por la Costa, la Sierra y la Selva — toca una imagen para ampliar</p>
+    </header>
+
+    <!-- MAPA ILUSTRADO -->
+    <div class="map">
+      <img src="URL_MAPA_ILUSTRADO" alt="Mapa ilustrado Costa-Sierra-Selva" />
+    </div>
+
+    <!-- COSTA -->
+    <section>
+      <div class="region-title"><h2>🌊 COSTA — Frescura marina y sazón urbana</h2></div>
+      <p class="note">Donde la corriente de Humboldt da vida a mariscos excepcionales y la cocina criolla florece en los mercados.</p>
+
+      <div class="dish">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Ceviche_peruano.jpg" alt="Ceviche Limeño" />
+        <div class="info">
+          <strong>Ceviche Limeño</strong>
+          Pescado blanco marinado en limón, ají limo y cebolla morada. Acompañado de camote y maíz chulpe.
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/31/Lomo_Saltado.JPG" alt="Lomo Saltado" />
+        <div class="info">
+          <strong>Lomo Saltado</strong>
+          Salteado de res con cebolla y tomate, fusión chino-criolla. Servido con papas fritas y arroz.
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Rocoto_relleno.jpg" alt="Rocoto Relleno" />
+        <div class="info">
+          <strong>Rocoto Relleno</strong>
+          Ají rocoto relleno de carne, maní y pasas; tradición arequipeña con carácter.
+        </div>
+      </div>
+    </section>
+
+    <!-- SIERRA -->
+    <section>
+      <div class="region-title"><h2>🏔️ SIERRA — Sabores ancestrales de los Andes</h2></div>
+      <p class="note">La diversidad de papas, granos y técnicas ancestrales forman la base de esta cocina de altura.</p>
+
+      <div class="dish">
+        <!-- Aquí puedes cambiar por una imagen de Pachamanca si consigues una buena -->
+        <img src="URL_PACHAMANCA" alt="Pachamanca" />
+        <div class="info">
+          <strong>Pachamanca</strong>
+          Carnes y tubérculos cocidos bajo tierra con piedras calientes — rito y sabor andino.
+        </div>
+      </div>
+
+      <div class="dish">
+        <!-- Aquí imagen de Chupe de Quinua -->
+        <img src="URL_CHUPE_QUINUA" alt="Chupe de Quinua" />
+        <div class="info">
+          <strong>Chupe de Quinua</strong>
+          Sopa nutritiva con quinua, papa, queso y hierbas.
+        </div>
+      </div>
+    </section>
+
+    <!-- SELVA -->
+    <section>
+      <div class="region-title"><h2>🌿 SELVA — Exuberancia y sabores tropicales</h2></div>
+      <p class="note">La Amazonía aporta frutas, palmitos y técnicas únicas que enriquecen la gastronomía peruana.</p>
+
+      <div class="dish">
+        <!-- Aquí puedes agregar imagen de Juane -->
+        <img src="URL_JUANE" alt="Juane" />
+        <div class="info">
+          <strong>Juane de Gallina</strong>
+          Arroz sazonado y relleno, envuelto en hoja de bijao; plato festivo de la selva.
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="URL_TACACHO" alt="Tacacho con Cecina" />
+        <div class="info">
+          <strong>Tacacho con Cecina</strong>
+          Plátano verde majado con manteca, acompañado de cecina ahumada.
+        </div>
+      </div>
+
+      <div class="dish">
+        <img src="URL_ENSALADA_CHONTA" alt="Ensalada de Chonta" />
+        <div class="info">
+          <strong>Ensalada de Chonta</strong>
+          Palmito fresco con limón y ají charapita — fresca y crocante.
+        </div>
+      </div>
+    </section>
+
+    <!-- POSTRES Y BEBIDAS -->
+    <section>
+      <div class="region-title"><h2>🍰 Postres y bebidas</h2></div>
+      <p class="note"><strong>Postres:</strong> Suspiro Limeño · Mazamorra Morada · Picarones<br />
+      <strong>Bebidas:</strong> Chicha Morada · Emoliente Andino · Pisco Sour</p>
+    </section>
+
+    <div class="slogan">“El Perú se saborea con los cinco sentidos.”</div>
+
+    <footer>
+      Imágenes: “Ceviche peruano” (MiguelAlanCS, CC BY-SA 4.0), “Lomo Saltado” (HugoMon, CC BY 3.0), “Rocoto Relleno” (Idan Robbins, CC BY-SA 4.0) — Ver licencias completas en Wikimedia Commons.
+    </footer>
+  </div>
+</body>
+</html>
